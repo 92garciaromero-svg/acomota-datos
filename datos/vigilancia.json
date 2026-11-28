@@ -16,7 +16,7 @@
   "aviso": null
  },
  "bhd": {
-  "fallas": 10,
+  "fallas": 11,
   "aviso": 1,
   "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.9239)"
  },
@@ -41,7 +41,7 @@
   "aviso": null
  },
  "cibao": {
-  "fallas": 10,
+  "fallas": 11,
   "aviso": 2,
   "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.9239)"
  },
