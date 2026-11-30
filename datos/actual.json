@@ -1,14 +1,14 @@
 {
  "version": 1,
- "actualizado": "2026-11-28T20:23-04:00",
+ "actualizado": "2026-11-30T19:59-04:00",
  "banco_central": {
   "usd": {
-   "compra": 60.646,
-   "venta": 61.1019
+   "compra": 61.1999,
+   "venta": 61.8022
   },
-  "fecha_fuente": "2026-11-27",
+  "fecha_fuente": "2026-11-30",
   "vigente": true,
-  "leido": "2026-11-28T20:23-04:00",
+  "leido": "2026-11-30T19:59-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 60.646,
@@ -22,16 +22,16 @@
    "tipo": "Banco",
    "fuente": "https://popularenlinea.com/_api/web/lists/getbytitle('Rates')/items?$filter=ItemID%20eq%20%271%27",
    "usd": {
-    "compra": 58.3,
-    "venta": 61.65
+    "compra": 58.5,
+    "venta": 61.85
    },
    "eur": {
     "compra": 65.15,
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-11-28T20:23-04:00",
-   "fecha_fuente": "2026-11-27T12:35:00+00:00",
+   "leido": "2026-11-30T19:59-04:00",
+   "fecha_fuente": "2026-11-30T11:00:00+00:00",
    "ayer": {
     "usd": {
      "compra": 58.3,
@@ -72,7 +72,7 @@
    "leido": "2026-11-21T19:44-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (70.0) está a más de 6 % de la referencia (65.9196)"
+   "motivo": "EUR: la venta (70.0) está a más de 6 % de la referencia (65.8328)"
   },
   {
    "id": "scotiabank",
@@ -87,7 +87,7 @@
     "compra": 64.8,
     "venta": 69.8
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-11-28T20:23-04:00",
    "fecha_fuente": null,
    "ayer": {
@@ -99,7 +99,8 @@
      "compra": 64.8,
      "venta": 69.8
     }
-   }
+   },
+   "motivo": "EUR: la venta (69.8) está a más de 6 % de la referencia (65.8328)"
   },
   {
    "id": "caribe",
@@ -127,7 +128,7 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-11-28T20:23-04:00",
+   "leido": "2026-11-30T19:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -146,15 +147,15 @@
    "tipo": "Banco",
    "fuente": "https://backend.bancovimenca.com/api/services/bank/tasa",
    "usd": {
-    "compra": 59.5,
-    "venta": 61.7
+    "compra": 59.8,
+    "venta": 61.85
    },
    "eur": {
     "compra": 64.8,
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-11-28T20:23-04:00",
+   "leido": "2026-11-30T19:59-04:00",
    "fecha_fuente": "2026-11-30",
    "ayer": {
     "usd": {
@@ -173,7 +174,7 @@
    "tipo": "Asociación",
    "fuente": "https://www.apap.com.do/",
    "usd": {
-    "compra": 58.5,
+    "compra": 59.25,
     "venta": 61.75
    },
    "eur": {
@@ -181,7 +182,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-11-28T20:23-04:00",
+   "leido": "2026-11-30T19:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -211,7 +212,7 @@
    "leido": "2026-11-21T19:44-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (70.0) está a más de 6 % de la referencia (65.9196)"
+   "motivo": "EUR: la venta (70.0) está a más de 6 % de la referencia (65.8328)"
   },
   {
    "id": "caribeexpress",
@@ -219,15 +220,15 @@
    "tipo": "Remesadora",
    "fuente": "https://caribeexpress.com.do/servicios/cambio",
    "usd": {
-    "compra": 60.0,
+    "compra": 60.25,
     "venta": null
    },
    "eur": {
-    "compra": 64.8,
+    "compra": 65.0,
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-11-28T20:23-04:00",
+   "leido": "2026-11-30T19:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -246,40 +247,40 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 60.0384
+    "pesos": 60.1178
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 65.9196
+    "pesos": 65.8328
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 42.2583
+    "pesos": 42.203
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 78.7588
+    "pesos": 78.8457
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0634
+    "pesos": 3.0735
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 72.1761
+    "pesos": 71.9269
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.4586
+    "pesos": 0.4619
    }
   ],
-  "fecha_fuente": "Sun, 29 Nov 2026 00:02:31 +0000",
+  "fecha_fuente": "Mon, 30 Nov 2026 00:02:32 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
@@ -347,13 +348,13 @@
   "bancocentral": "ok",
   "popular": "ok",
   "banreservas": "enlace",
-  "bhd": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.9196)",
-  "scotiabank": "ok",
+  "bhd": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.8328)",
+  "scotiabank": "error: EUR: la venta (69.8) está a más de 6 % de la referencia (65.8328)",
   "caribe": "enlace",
   "bdi": "ok",
   "vimenca": "ok",
   "apap": "ok",
-  "cibao": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.9196)",
+  "cibao": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.8328)",
   "caribeexpress": "ok",
   "micm": "ok"
  }

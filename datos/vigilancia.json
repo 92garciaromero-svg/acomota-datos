@@ -16,13 +16,14 @@
   "aviso": null
  },
  "bhd": {
-  "fallas": 12,
+  "fallas": 13,
   "aviso": 1,
-  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.9196)"
+  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.8328)"
  },
  "scotiabank": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "error: EUR: la venta (69.8) está a más de 6 % de la referencia (65.8328)"
  },
  "caribe": {
   "fallas": 0,
@@ -41,9 +42,9 @@
   "aviso": null
  },
  "cibao": {
-  "fallas": 12,
+  "fallas": 13,
   "aviso": 2,
-  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.9196)"
+  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.8328)"
  },
  "caribeexpress": {
   "fallas": 0,
