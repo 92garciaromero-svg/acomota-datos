@@ -1,14 +1,14 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T15:40-04:00",
+ "actualizado": "2026-12-04T22:50-04:00",
  "banco_central": {
   "usd": {
-   "compra": 61.2851,
-   "venta": 61.7282
+   "compra": 61.2974,
+   "venta": 61.8671
   },
-  "fecha_fuente": "2026-12-03",
+  "fecha_fuente": "2026-12-04",
   "vigente": true,
-  "leido": "2026-12-04T15:40-04:00",
+  "leido": "2026-12-04T22:50-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.1291,
@@ -30,7 +30,7 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": "2026-12-03T11:10:00+00:00",
    "ayer": {
     "usd": {
@@ -69,7 +69,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -135,7 +135,7 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -162,7 +162,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": "2026-12-04",
    "ayer": {
     "usd": {
@@ -189,7 +189,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -216,7 +216,7 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -243,7 +243,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-04T15:40-04:00",
+   "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -262,32 +262,32 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.3723
+    "pesos": 61.3497
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 66.4673
+    "pesos": 66.4408
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 43.0589
+    "pesos": 43.0478
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 79.6813
+    "pesos": 79.6432
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.1314
+    "pesos": 3.135
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 72.2648
+    "pesos": 72.1917
    },
    {
     "codigo": "HTG",
@@ -295,14 +295,14 @@
     "pesos": 0.4676
    }
   ],
-  "fecha_fuente": "Fri, 04 Dec 2026 00:02:32 +0000",
+  "fecha_fuente": "Sat, 05 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
  },
  "combustibles": {
-  "publicado": "2026-11-27T21:37:31+00:00",
-  "semana": "28 de noviembre al 4 de diciembre",
+  "publicado": "2026-12-04T20:00:44+00:00",
+  "semana": "5 al 11 de diciembre",
   "precios": [
    {
     "id": "gasolina_premium",
@@ -342,9 +342,9 @@
    {
     "id": "kerosene",
     "nombre": "Kerosene",
-    "precio": 312.9,
+    "precio": 317.7,
     "unidad": "galón",
-    "cambio": -29.6
+    "cambio": 4.8
    },
    {
     "id": "gas_natural",
@@ -354,7 +354,7 @@
     "cambio": 0.0
    }
   ],
-  "enlace": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-2/",
+  "enlace": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-3/",
   "vigente": true,
   "fuente": "https://micm.gob.do"
  },
