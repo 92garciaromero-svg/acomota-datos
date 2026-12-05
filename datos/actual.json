@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T22:50-04:00",
+ "actualizado": "2026-12-05T15:11-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.2974,
@@ -8,11 +8,11 @@
   },
   "fecha_fuente": "2026-12-04",
   "vigente": true,
-  "leido": "2026-12-04T22:50-04:00",
+  "leido": "2026-12-05T15:11-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.1291,
-   "venta": 61.6493
+   "compra": 61.2974,
+   "venta": 61.8671
   }
  },
  "lugares": [
@@ -30,12 +30,12 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
+   "leido": "2026-12-05T15:11-04:00",
    "fecha_fuente": "2026-12-03T11:10:00+00:00",
    "ayer": {
     "usd": {
-     "compra": 58.5,
-     "venta": 61.85
+     "compra": 58.6,
+     "venta": 61.95
     },
     "eur": {
      "compra": 65.15,
@@ -68,19 +68,20 @@
     "compra": 64.5,
     "venta": 70.0
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-12-04T22:50-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 58.5,
-     "venta": 61.85
+     "compra": 58.6,
+     "venta": 61.95
     },
     "eur": {
      "compra": 64.5,
      "venta": 70.0
     }
-   }
+   },
+   "motivo": "USD: la compra (57.75) está a más de 6 % de la referencia (61.58225)"
   },
   {
    "id": "scotiabank",
@@ -96,16 +97,16 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
+   "leido": "2026-12-05T15:11-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 58.5,
-     "venta": 61.85
+     "compra": 58.6,
+     "venta": 61.95
     },
     "eur": {
-     "compra": 64.8,
-     "venta": 69.8
+     "compra": 64.5,
+     "venta": 69.5
     }
    }
   },
@@ -135,7 +136,7 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
+   "leido": "2026-12-05T15:11-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -162,12 +163,12 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
-   "fecha_fuente": "2026-12-04",
+   "leido": "2026-12-05T15:11-04:00",
+   "fecha_fuente": "2026-12-07",
    "ayer": {
     "usd": {
-     "compra": 59.8,
-     "venta": 61.85
+     "compra": 59.9,
+     "venta": 61.95
     },
     "eur": {
      "compra": 64.8,
@@ -189,12 +190,12 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
+   "leido": "2026-12-05T15:11-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
      "compra": 59.5,
-     "venta": 61.85
+     "venta": 61.95
     },
     "eur": {
      "compra": 64.5,
@@ -216,7 +217,7 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
+   "leido": "2026-12-05T15:11-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -225,7 +226,7 @@
     },
     "eur": {
      "compra": 64.5,
-     "venta": 70.0
+     "venta": 69.65
     }
    }
   },
@@ -243,11 +244,11 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-04T22:50-04:00",
+   "leido": "2026-12-05T15:11-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 60.25,
+     "compra": 60.5,
      "venta": null
     },
     "eur": {
@@ -363,7 +364,7 @@
   "bancocentral": "ok",
   "popular": "ok",
   "banreservas": "enlace",
-  "bhd": "ok",
+  "bhd": "error: USD: la compra (57.75) está a más de 6 % de la referencia (61.58225)",
   "scotiabank": "ok",
   "caribe": "enlace",
   "bdi": "ok",

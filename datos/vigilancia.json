@@ -16,8 +16,9 @@
   "aviso": null
  },
  "bhd": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "error: USD: la compra (57.75) está a más de 6 % de la referencia (61.58225)"
  },
  "scotiabank": {
   "fallas": 0,
