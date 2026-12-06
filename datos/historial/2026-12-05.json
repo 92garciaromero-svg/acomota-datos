@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-05T15:11-04:00",
+ "actualizado": "2026-12-05T22:12-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.2974,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-04",
   "vigente": true,
-  "leido": "2026-12-05T15:11-04:00",
+  "leido": "2026-12-05T22:12-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.2974,
@@ -30,7 +30,7 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": "2026-12-03T11:10:00+00:00",
    "ayer": {
     "usd": {
@@ -97,7 +97,7 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -136,7 +136,7 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -163,7 +163,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": "2026-12-07",
    "ayer": {
     "usd": {
@@ -190,7 +190,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -217,7 +217,7 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -244,7 +244,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-05T15:11-04:00",
+   "leido": "2026-12-05T22:12-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -263,7 +263,7 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.3497
+    "pesos": 61.3535
    },
    {
     "codigo": "EUR",
@@ -283,7 +283,7 @@
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.135
+    "pesos": 3.1349
    },
    {
     "codigo": "CHF",
@@ -296,7 +296,7 @@
     "pesos": 0.4676
    }
   ],
-  "fecha_fuente": "Sat, 05 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Sun, 06 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
