@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-07T20:25-04:00",
+ "actualizado": "2026-12-08T18:17-04:00",
  "banco_central": {
   "usd": {
-   "compra": 61.5136,
-   "venta": 61.9144
+   "compra": 61.613,
+   "venta": 62.045
   },
-  "fecha_fuente": "2026-12-07",
+  "fecha_fuente": "2026-12-08",
   "vigente": true,
-  "leido": "2026-12-07T20:25-04:00",
+  "leido": "2026-12-08T18:17-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.2974,
-   "venta": 61.8671
+   "compra": 61.5136,
+   "venta": 61.9144
   }
  },
  "lugares": [
@@ -22,20 +22,20 @@
    "tipo": "Banco",
    "fuente": "https://popularenlinea.com/_api/web/lists/getbytitle('Rates')/items?$filter=ItemID%20eq%20%271%27",
    "usd": {
-    "compra": 58.7,
-    "venta": 62.05
+    "compra": 58.8,
+    "venta": 62.15
    },
    "eur": {
-    "compra": 65.15,
-    "venta": 69.65
+    "compra": 65.4,
+    "venta": 69.9
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
-   "fecha_fuente": "2026-12-07T16:10:00+00:00",
+   "leido": "2026-12-08T18:17-04:00",
+   "fecha_fuente": "2026-12-08T13:35:00+00:00",
    "ayer": {
     "usd": {
-     "compra": 58.6,
-     "venta": 61.95
+     "compra": 58.7,
+     "venta": 62.05
     },
     "eur": {
      "compra": 65.15,
@@ -61,17 +61,26 @@
    "tipo": "Banco",
    "fuente": "https://backend.bhd.com.do/api/modal-cambio-rate?populate=deep",
    "usd": {
-    "compra": 58.7,
-    "venta": 62.05
+    "compra": 58.8,
+    "venta": 62.15
    },
    "eur": {
     "compra": 64.5,
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
+   "leido": "2026-12-08T18:17-04:00",
    "fecha_fuente": null,
-   "ayer": null
+   "ayer": {
+    "usd": {
+     "compra": 58.7,
+     "venta": 62.05
+    },
+    "eur": {
+     "compra": 64.5,
+     "venta": 70.0
+    }
+   }
   },
   {
    "id": "scotiabank",
@@ -79,15 +88,15 @@
    "tipo": "Banco",
    "fuente": "https://do.scotiabank.com/banca-personal/tarifas/tasas-de-cambio.html",
    "usd": {
-    "compra": 58.6,
-    "venta": 61.95
+    "compra": 58.7,
+    "venta": 62.05
    },
    "eur": {
-    "compra": 64.5,
-    "venta": 69.5
+    "compra": 64.8,
+    "venta": 69.8
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
+   "leido": "2026-12-08T18:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -118,20 +127,20 @@
    "tipo": "Banco",
    "fuente": "https://www.bdi.com.do/",
    "usd": {
-    "compra": 60.5,
-    "venta": 62.05
+    "compra": 60.75,
+    "venta": 62.15
    },
    "eur": {
     "compra": 65.5,
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
+   "leido": "2026-12-08T18:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 60.45,
-     "venta": 61.95
+     "compra": 60.5,
+     "venta": 62.05
     },
     "eur": {
      "compra": 65.5,
@@ -145,20 +154,20 @@
    "tipo": "Banco",
    "fuente": "https://backend.bancovimenca.com/api/services/bank/tasa",
    "usd": {
-    "compra": 60.05,
-    "venta": 62.05
+    "compra": 60.25,
+    "venta": 62.15
    },
    "eur": {
     "compra": 64.8,
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
-   "fecha_fuente": "2026-12-07",
+   "leido": "2026-12-08T18:17-04:00",
+   "fecha_fuente": "2026-12-08",
    "ayer": {
     "usd": {
-     "compra": 59.9,
-     "venta": 61.95
+     "compra": 60.05,
+     "venta": 62.05
     },
     "eur": {
      "compra": 64.8,
@@ -173,19 +182,19 @@
    "fuente": "https://www.apap.com.do/",
    "usd": {
     "compra": 59.9,
-    "venta": 62.05
+    "venta": 62.15
    },
    "eur": {
     "compra": 64.5,
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
+   "leido": "2026-12-08T18:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 59.5,
-     "venta": 61.95
+     "compra": 59.9,
+     "venta": 62.05
     },
     "eur": {
      "compra": 64.5,
@@ -199,20 +208,20 @@
    "tipo": "Asociación",
    "fuente": "https://www.cibao.com.do/api/Coins/GetCoins",
    "usd": {
-    "compra": 59.8,
-    "venta": 62.05
+    "compra": 60.0,
+    "venta": 62.15
    },
    "eur": {
     "compra": 64.5,
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
+   "leido": "2026-12-08T18:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 59.25,
-     "venta": 61.95
+     "compra": 59.8,
+     "venta": 62.05
     },
     "eur": {
      "compra": 64.5,
@@ -234,7 +243,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-07T20:25-04:00",
+   "leido": "2026-12-08T18:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
