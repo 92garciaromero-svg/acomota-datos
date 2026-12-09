@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-08T18:17-04:00",
+ "actualizado": "2026-12-09T03:35-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.613,
@@ -8,11 +8,11 @@
   },
   "fecha_fuente": "2026-12-08",
   "vigente": true,
-  "leido": "2026-12-08T18:17-04:00",
+  "leido": "2026-12-09T03:35-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.5136,
-   "venta": 61.9144
+   "compra": 61.613,
+   "venta": 62.045
   }
  },
  "lugares": [
@@ -30,16 +30,16 @@
     "venta": 69.9
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": "2026-12-08T13:35:00+00:00",
    "ayer": {
     "usd": {
-     "compra": 58.7,
-     "venta": 62.05
+     "compra": 58.8,
+     "venta": 62.15
     },
     "eur": {
-     "compra": 65.15,
-     "venta": 69.65
+     "compra": 65.4,
+     "venta": 69.9
     }
    }
   },
@@ -69,12 +69,12 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 58.7,
-     "venta": 62.05
+     "compra": 58.8,
+     "venta": 62.15
     },
     "eur": {
      "compra": 64.5,
@@ -88,24 +88,24 @@
    "tipo": "Banco",
    "fuente": "https://do.scotiabank.com/banca-personal/tarifas/tasas-de-cambio.html",
    "usd": {
-    "compra": 58.7,
-    "venta": 62.05
+    "compra": 58.8,
+    "venta": 62.15
    },
    "eur": {
-    "compra": 64.8,
-    "venta": 69.8
+    "compra": 65.2,
+    "venta": 70.2
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 58.6,
-     "venta": 61.95
+     "compra": 58.7,
+     "venta": 62.05
     },
     "eur": {
-     "compra": 64.5,
-     "venta": 69.5
+     "compra": 64.8,
+     "venta": 69.8
     }
    }
   },
@@ -135,12 +135,12 @@
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 60.5,
-     "venta": 62.05
+     "compra": 60.75,
+     "venta": 62.15
     },
     "eur": {
      "compra": 65.5,
@@ -162,12 +162,12 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": "2026-12-08",
    "ayer": {
     "usd": {
-     "compra": 60.05,
-     "venta": 62.05
+     "compra": 60.25,
+     "venta": 62.15
     },
     "eur": {
      "compra": 64.8,
@@ -189,12 +189,12 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
      "compra": 59.9,
-     "venta": 62.05
+     "venta": 62.15
     },
     "eur": {
      "compra": 64.5,
@@ -216,12 +216,12 @@
     "venta": 69.65
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 59.8,
-     "venta": 62.05
+     "compra": 60.0,
+     "venta": 62.15
     },
     "eur": {
      "compra": 64.5,
@@ -243,7 +243,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-08T18:17-04:00",
+   "leido": "2026-12-09T03:35-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -262,40 +262,40 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.3158
+    "pesos": 61.4515
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 66.5247
+    "pesos": 66.6933
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 43.1109
+    "pesos": 43.0793
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 79.6242
+    "pesos": 79.8212
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0941
+    "pesos": 3.0934
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 71.9269
+    "pesos": 71.8959
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.4676
+    "pesos": 0.4689
    }
   ],
-  "fecha_fuente": "Tue, 08 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Wed, 09 Dec 2026 00:02:32 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
