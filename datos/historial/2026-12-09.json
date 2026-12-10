@@ -1,14 +1,14 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T03:35-04:00",
+ "actualizado": "2026-12-09T21:23-04:00",
  "banco_central": {
   "usd": {
-   "compra": 61.613,
-   "venta": 62.045
+   "compra": 61.7043,
+   "venta": 62.149
   },
-  "fecha_fuente": "2026-12-08",
+  "fecha_fuente": "2026-12-09",
   "vigente": true,
-  "leido": "2026-12-09T03:35-04:00",
+  "leido": "2026-12-09T21:23-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.613,
@@ -22,16 +22,16 @@
    "tipo": "Banco",
    "fuente": "https://popularenlinea.com/_api/web/lists/getbytitle('Rates')/items?$filter=ItemID%20eq%20%271%27",
    "usd": {
-    "compra": 58.8,
-    "venta": 62.15
+    "compra": 58.9,
+    "venta": 62.25
    },
    "eur": {
-    "compra": 65.4,
-    "venta": 69.9
+    "compra": 65.6,
+    "venta": 70.1
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
-   "fecha_fuente": "2026-12-08T13:35:00+00:00",
+   "leido": "2026-12-09T21:23-04:00",
+   "fecha_fuente": "2026-12-09T10:45:00+00:00",
    "ayer": {
     "usd": {
      "compra": 58.8,
@@ -61,15 +61,15 @@
    "tipo": "Banco",
    "fuente": "https://backend.bhd.com.do/api/modal-cambio-rate?populate=deep",
    "usd": {
-    "compra": 58.8,
-    "venta": 62.15
+    "compra": 58.9,
+    "venta": 62.25
    },
    "eur": {
     "compra": 64.5,
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
+   "leido": "2026-12-09T21:23-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -88,15 +88,15 @@
    "tipo": "Banco",
    "fuente": "https://do.scotiabank.com/banca-personal/tarifas/tasas-de-cambio.html",
    "usd": {
-    "compra": 58.8,
-    "venta": 62.15
+    "compra": 58.9,
+    "venta": 62.25
    },
    "eur": {
-    "compra": 65.2,
-    "venta": 70.2
+    "compra": 65.3,
+    "venta": 70.3
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
+   "leido": "2026-12-09T21:23-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -127,15 +127,15 @@
    "tipo": "Banco",
    "fuente": "https://www.bdi.com.do/",
    "usd": {
-    "compra": 60.75,
-    "venta": 62.15
+    "compra": 60.9,
+    "venta": 62.25
    },
    "eur": {
-    "compra": 65.5,
-    "venta": 69.5
+    "compra": 66.0,
+    "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
+   "leido": "2026-12-09T21:23-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -155,15 +155,15 @@
    "fuente": "https://backend.bancovimenca.com/api/services/bank/tasa",
    "usd": {
     "compra": 60.25,
-    "venta": 62.15
+    "venta": 62.25
    },
    "eur": {
     "compra": 64.8,
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
-   "fecha_fuente": "2026-12-08",
+   "leido": "2026-12-09T21:23-04:00",
+   "fecha_fuente": "2026-12-09",
    "ayer": {
     "usd": {
      "compra": 60.25,
@@ -181,15 +181,15 @@
    "tipo": "Asociación",
    "fuente": "https://www.apap.com.do/",
    "usd": {
-    "compra": 59.9,
-    "venta": 62.15
+    "compra": 60.0,
+    "venta": 62.25
    },
    "eur": {
-    "compra": 64.5,
-    "venta": 69.0
+    "compra": 65.0,
+    "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
+   "leido": "2026-12-09T21:23-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -209,14 +209,14 @@
    "fuente": "https://www.cibao.com.do/api/Coins/GetCoins",
    "usd": {
     "compra": 60.0,
-    "venta": 62.15
+    "venta": 62.25
    },
    "eur": {
     "compra": 64.5,
-    "venta": 69.65
+    "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
+   "leido": "2026-12-09T21:23-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -243,7 +243,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-09T03:35-04:00",
+   "leido": "2026-12-09T21:23-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -262,40 +262,40 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.4515
+    "pesos": 61.5309
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 66.6933
+    "pesos": 66.8181
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 43.0793
+    "pesos": 43.1462
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 79.8212
+    "pesos": 80.1025
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0934
+    "pesos": 3.1008
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 71.8959
+    "pesos": 71.8494
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.4689
+    "pesos": 0.47
    }
   ],
-  "fecha_fuente": "Wed, 09 Dec 2026 00:02:32 +0000",
+  "fecha_fuente": "Thu, 10 Dec 2026 00:02:32 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
