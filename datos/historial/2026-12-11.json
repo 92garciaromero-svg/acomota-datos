@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-11T00:17-04:00",
+ "banco_central": {
+  "usd": {
+   "compra": 61.7688,
+   "venta": 62.2725
+  },
+  "fecha_fuente": "2026-12-10",
+  "vigente": true,
+  "leido": "2026-12-11T00:17-04:00",
+  "fuente": "https://www.bancentral.gov.do/",
+  "ayer": {
+   "compra": 61.7043,
+   "venta": 62.149
+  }
+ },
+ "lugares": [
+  {
+   "id": "popular",
+   "nombre": "Banco Popular",
+   "tipo": "Banco",
+   "fuente": "https://popularenlinea.com/_api/web/lists/getbytitle('Rates')/items?$filter=ItemID%20eq%20%271%27",
+   "usd": {
+    "compra": 59.0,
+    "venta": 62.35
+   },
+   "eur": {
+    "compra": 65.35,
+    "venta": 69.85
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": "2026-12-11T12:10:00+00:00",
+   "ayer": {
+    "usd": {
+     "compra": 58.9,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 65.6,
+     "venta": 70.1
+    }
+   }
+  },
+  {
+   "id": "banreservas",
+   "nombre": "Banreservas",
+   "tipo": "Banco",
+   "fuente": "https://www.banreservas.com/",
+   "usd": null,
+   "eur": null,
+   "vigente": false,
+   "solo_enlace": true,
+   "enlace": "https://www.banreservas.com/calculadoras/#divisas",
+   "ayer": null
+  },
+  {
+   "id": "bhd",
+   "nombre": "BHD",
+   "tipo": "Banco",
+   "fuente": "https://backend.bhd.com.do/api/modal-cambio-rate?populate=deep",
+   "usd": {
+    "compra": 59.1,
+    "venta": 62.35
+   },
+   "eur": {
+    "compra": 64.5,
+    "venta": 70.0
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": null,
+   "ayer": {
+    "usd": {
+     "compra": 58.9,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 64.5,
+     "venta": 70.0
+    }
+   }
+  },
+  {
+   "id": "scotiabank",
+   "nombre": "Scotiabank",
+   "tipo": "Banco",
+   "fuente": "https://do.scotiabank.com/banca-personal/tarifas/tasas-de-cambio.html",
+   "usd": {
+    "compra": 59.0,
+    "venta": 62.35
+   },
+   "eur": {
+    "compra": 64.8,
+    "venta": 69.8
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": null,
+   "ayer": {
+    "usd": {
+     "compra": 58.9,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 65.3,
+     "venta": 70.3
+    }
+   }
+  },
+  {
+   "id": "caribe",
+   "nombre": "Banco Caribe",
+   "tipo": "Banco",
+   "fuente": "https://www.bancocaribe.com.do/",
+   "usd": null,
+   "eur": null,
+   "vigente": false,
+   "solo_enlace": true,
+   "enlace": "https://www.bancocaribe.com.do/divisas#pills-tab-divisa",
+   "ayer": null
+  },
+  {
+   "id": "bdi",
+   "nombre": "Banco BDI",
+   "tipo": "Banco",
+   "fuente": "https://www.bdi.com.do/",
+   "usd": {
+    "compra": 61.0,
+    "venta": 62.35
+   },
+   "eur": {
+    "compra": 66.0,
+    "venta": 70.0
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": null,
+   "ayer": {
+    "usd": {
+     "compra": 60.9,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 66.0,
+     "venta": 70.0
+    }
+   }
+  },
+  {
+   "id": "vimenca",
+   "nombre": "Banco Vimenca",
+   "tipo": "Banco",
+   "fuente": "https://backend.bancovimenca.com/api/services/bank/tasa",
+   "usd": {
+    "compra": 60.25,
+    "venta": 62.25
+   },
+   "eur": {
+    "compra": 64.8,
+    "venta": 69.0
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": "2026-12-10",
+   "ayer": {
+    "usd": {
+     "compra": 60.25,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 64.8,
+     "venta": 69.0
+    }
+   }
+  },
+  {
+   "id": "apap",
+   "nombre": "APAP",
+   "tipo": "Asociación",
+   "fuente": "https://www.apap.com.do/",
+   "usd": {
+    "compra": 60.0,
+    "venta": 62.35
+   },
+   "eur": {
+    "compra": 65.0,
+    "venta": 70.0
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": null,
+   "ayer": {
+    "usd": {
+     "compra": 60.0,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 65.0,
+     "venta": 70.0
+    }
+   }
+  },
+  {
+   "id": "cibao",
+   "nombre": "Asociación Cibao",
+   "tipo": "Asociación",
+   "fuente": "https://www.cibao.com.do/api/Coins/GetCoins",
+   "usd": {
+    "compra": 60.0,
+    "venta": 62.35
+   },
+   "eur": {
+    "compra": 64.5,
+    "venta": 70.0
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": null,
+   "ayer": {
+    "usd": {
+     "compra": 60.0,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 64.5,
+     "venta": 70.0
+    }
+   }
+  },
+  {
+   "id": "caribeexpress",
+   "nombre": "Caribe Express",
+   "tipo": "Remesadora",
+   "fuente": "https://caribeexpress.com.do/servicios/cambio",
+   "usd": {
+    "compra": 61.0,
+    "venta": null
+   },
+   "eur": {
+    "compra": 65.7,
+    "venta": null
+   },
+   "vigente": true,
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": null,
+   "ayer": {
+    "usd": {
+     "compra": 60.5,
+     "venta": null
+    },
+    "eur": {
+     "compra": 65.0,
+     "venta": null
+    }
+   }
+  }
+ ],
+ "monedas": {
+  "lista": [
+   {
+    "codigo": "USD",
+    "nombre": "Dólar estadounidense",
+    "pesos": 62.0232
+   },
+   {
+    "codigo": "EUR",
+    "nombre": "Euro",
+    "pesos": 67.0466
+   },
+   {
+    "codigo": "CAD",
+    "nombre": "Dólar canadiense",
+    "pesos": 43.1462
+   },
+   {
+    "codigo": "GBP",
+    "nombre": "Libra esterlina",
+    "pesos": 80.36
+   },
+   {
+    "codigo": "MXN",
+    "nombre": "Peso mexicano",
+    "pesos": 3.1142
+   },
+   {
+    "codigo": "CHF",
+    "nombre": "Franco suizo",
+    "pesos": 72.0357
+   },
+   {
+    "codigo": "HTG",
+    "nombre": "Gourde haitiano",
+    "pesos": 0.4701
+   }
+  ],
+  "fecha_fuente": "Fri, 11 Dec 2026 00:02:31 +0000",
+  "vigente": true,
+  "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
+  "fuente": "https://www.exchangerate-api.com"
+ },
+ "combustibles": {
+  "publicado": "2026-12-04T20:00:44+00:00",
+  "semana": "5 al 11 de diciembre",
+  "precios": [
+   {
+    "id": "gasolina_premium",
+    "nombre": "Gasolina premium",
+    "precio": 362.1,
+    "unidad": "galón",
+    "cambio": 0.0
+   },
+   {
+    "id": "gasolina_regular",
+    "nombre": "Gasolina regular",
+    "precio": 317.5,
+    "unidad": "galón",
+    "cambio": 0.0
+   },
+   {
+    "id": "gasoil_regular",
+    "nombre": "Gasoil regular",
+    "precio": 270.8,
+    "unidad": "galón",
+    "cambio": 0.0
+   },
+   {
+    "id": "gasoil_optimo",
+    "nombre": "Gasoil óptimo",
+    "precio": 322.1,
+    "unidad": "galón",
+    "cambio": 0.0
+   },
+   {
+    "id": "glp",
+    "nombre": "Gas (GLP)",
+    "precio": 135.2,
+    "unidad": "galón",
+    "cambio": 0.0
+   },
+   {
+    "id": "kerosene",
+    "nombre": "Kerosene",
+    "precio": 317.7,
+    "unidad": "galón",
+    "cambio": 4.8
+   },
+   {
+    "id": "gas_natural",
+    "nombre": "Gas natural",
+    "precio": 43.97,
+    "unidad": "m³",
+    "cambio": 0.0
+   }
+  ],
+  "enlace": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-3/",
+  "vigente": true,
+  "fuente": "https://micm.gob.do"
+ },
+ "estado": {
+  "exchangerate": "ok",
+  "bancocentral": "ok",
+  "popular": "ok",
+  "banreservas": "enlace",
+  "bhd": "ok",
+  "scotiabank": "ok",
+  "caribe": "enlace",
+  "bdi": "ok",
+  "vimenca": "ok",
+  "apap": "ok",
+  "cibao": "ok",
+  "caribeexpress": "ok",
+  "micm": "ok"
+ }
+}

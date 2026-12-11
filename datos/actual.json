@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T21:23-04:00",
+ "actualizado": "2026-12-11T00:17-04:00",
  "banco_central": {
   "usd": {
-   "compra": 61.7043,
-   "venta": 62.149
+   "compra": 61.7688,
+   "venta": 62.2725
   },
-  "fecha_fuente": "2026-12-09",
+  "fecha_fuente": "2026-12-10",
   "vigente": true,
-  "leido": "2026-12-09T21:23-04:00",
+  "leido": "2026-12-11T00:17-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.613,
-   "venta": 62.045
+   "compra": 61.7043,
+   "venta": 62.149
   }
  },
  "lugares": [
@@ -22,24 +22,24 @@
    "tipo": "Banco",
    "fuente": "https://popularenlinea.com/_api/web/lists/getbytitle('Rates')/items?$filter=ItemID%20eq%20%271%27",
    "usd": {
-    "compra": 58.9,
-    "venta": 62.25
+    "compra": 59.0,
+    "venta": 62.35
    },
    "eur": {
-    "compra": 65.6,
-    "venta": 70.1
+    "compra": 65.35,
+    "venta": 69.85
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
-   "fecha_fuente": "2026-12-09T10:45:00+00:00",
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": "2026-12-11T12:10:00+00:00",
    "ayer": {
     "usd": {
-     "compra": 58.8,
-     "venta": 62.15
+     "compra": 58.9,
+     "venta": 62.25
     },
     "eur": {
-     "compra": 65.4,
-     "venta": 69.9
+     "compra": 65.6,
+     "venta": 70.1
     }
    }
   },
@@ -61,20 +61,20 @@
    "tipo": "Banco",
    "fuente": "https://backend.bhd.com.do/api/modal-cambio-rate?populate=deep",
    "usd": {
-    "compra": 58.9,
-    "venta": 62.25
+    "compra": 59.1,
+    "venta": 62.35
    },
    "eur": {
     "compra": 64.5,
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
+   "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 58.8,
-     "venta": 62.15
+     "compra": 58.9,
+     "venta": 62.25
     },
     "eur": {
      "compra": 64.5,
@@ -88,24 +88,24 @@
    "tipo": "Banco",
    "fuente": "https://do.scotiabank.com/banca-personal/tarifas/tasas-de-cambio.html",
    "usd": {
-    "compra": 58.9,
-    "venta": 62.25
+    "compra": 59.0,
+    "venta": 62.35
    },
    "eur": {
-    "compra": 65.3,
-    "venta": 70.3
+    "compra": 64.8,
+    "venta": 69.8
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
+   "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 58.7,
-     "venta": 62.05
+     "compra": 58.9,
+     "venta": 62.25
     },
     "eur": {
-     "compra": 64.8,
-     "venta": 69.8
+     "compra": 65.3,
+     "venta": 70.3
     }
    }
   },
@@ -127,24 +127,24 @@
    "tipo": "Banco",
    "fuente": "https://www.bdi.com.do/",
    "usd": {
-    "compra": 60.9,
-    "venta": 62.25
+    "compra": 61.0,
+    "venta": 62.35
    },
    "eur": {
     "compra": 66.0,
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
+   "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 60.75,
-     "venta": 62.15
+     "compra": 60.9,
+     "venta": 62.25
     },
     "eur": {
-     "compra": 65.5,
-     "venta": 69.5
+     "compra": 66.0,
+     "venta": 70.0
     }
    }
   },
@@ -162,12 +162,12 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
-   "fecha_fuente": "2026-12-09",
+   "leido": "2026-12-11T00:17-04:00",
+   "fecha_fuente": "2026-12-10",
    "ayer": {
     "usd": {
      "compra": 60.25,
-     "venta": 62.15
+     "venta": 62.25
     },
     "eur": {
      "compra": 64.8,
@@ -182,23 +182,23 @@
    "fuente": "https://www.apap.com.do/",
    "usd": {
     "compra": 60.0,
-    "venta": 62.25
+    "venta": 62.35
    },
    "eur": {
     "compra": 65.0,
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
+   "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 59.9,
-     "venta": 62.15
+     "compra": 60.0,
+     "venta": 62.25
     },
     "eur": {
-     "compra": 64.5,
-     "venta": 69.0
+     "compra": 65.0,
+     "venta": 70.0
     }
    }
   },
@@ -209,23 +209,23 @@
    "fuente": "https://www.cibao.com.do/api/Coins/GetCoins",
    "usd": {
     "compra": 60.0,
-    "venta": 62.25
+    "venta": 62.35
    },
    "eur": {
     "compra": 64.5,
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
+   "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
      "compra": 60.0,
-     "venta": 62.15
+     "venta": 62.25
     },
     "eur": {
      "compra": 64.5,
-     "venta": 69.65
+     "venta": 70.0
     }
    }
   },
@@ -235,15 +235,15 @@
    "tipo": "Remesadora",
    "fuente": "https://caribeexpress.com.do/servicios/cambio",
    "usd": {
-    "compra": 60.5,
+    "compra": 61.0,
     "venta": null
    },
    "eur": {
-    "compra": 65.0,
+    "compra": 65.7,
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-09T21:23-04:00",
+   "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -262,12 +262,12 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.5309
+    "pesos": 62.0232
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 66.8181
+    "pesos": 67.0466
    },
    {
     "codigo": "CAD",
@@ -277,25 +277,25 @@
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 80.1025
+    "pesos": 80.36
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.1008
+    "pesos": 3.1142
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 71.8494
+    "pesos": 72.0357
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.47
+    "pesos": 0.4701
    }
   ],
-  "fecha_fuente": "Thu, 10 Dec 2026 00:02:32 +0000",
+  "fecha_fuente": "Fri, 11 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
