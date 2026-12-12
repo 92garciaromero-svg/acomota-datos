@@ -32,8 +32,9 @@
   "aviso": null
  },
  "vimenca": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "error: no se pudo descargar (500)"
  },
  "apap": {
   "fallas": 0,
