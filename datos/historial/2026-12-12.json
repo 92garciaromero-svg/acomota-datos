@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-12T00:03-04:00",
+ "actualizado": "2026-12-12T22:41-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.9267,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-11",
   "vigente": true,
-  "leido": "2026-12-12T00:03-04:00",
+  "leido": "2026-12-12T22:41-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.7688,
@@ -30,7 +30,7 @@
     "venta": 69.85
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": "2026-12-11T12:10:00+00:00",
    "ayer": {
     "usd": {
@@ -69,7 +69,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 69.8
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -135,7 +135,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -190,7 +190,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -217,7 +217,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -244,7 +244,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-12T00:03-04:00",
+   "leido": "2026-12-12T22:41-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -263,7 +263,7 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.9848
+    "pesos": 61.9886
    },
    {
     "codigo": "EUR",
@@ -288,7 +288,7 @@
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 72.1657
+    "pesos": 72.1605
    },
    {
     "codigo": "HTG",
@@ -296,7 +296,7 @@
     "pesos": 0.4703
    }
   ],
-  "fecha_fuente": "Sat, 12 Dec 2026 00:02:32 +0000",
+  "fecha_fuente": "Sun, 13 Dec 2026 00:02:32 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
