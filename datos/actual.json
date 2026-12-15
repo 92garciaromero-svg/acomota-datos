@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-12T22:41-04:00",
+ "actualizado": "2026-12-15T04:28-04:00",
  "banco_central": {
   "usd": {
-   "compra": 61.9267,
-   "venta": 62.2909
+   "compra": 61.9507,
+   "venta": 62.2227
   },
-  "fecha_fuente": "2026-12-11",
+  "fecha_fuente": "2026-12-14",
   "vigente": true,
-  "leido": "2026-12-12T22:41-04:00",
+  "leido": "2026-12-15T04:28-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.7688,
-   "venta": 62.2725
+   "compra": 61.9267,
+   "venta": 62.2909
   }
  },
  "lugares": [
@@ -26,12 +26,12 @@
     "venta": 62.35
    },
    "eur": {
-    "compra": 65.35,
-    "venta": 69.85
+    "compra": 64.95,
+    "venta": 69.45
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
-   "fecha_fuente": "2026-12-11T12:10:00+00:00",
+   "leido": "2026-12-15T04:28-04:00",
+   "fecha_fuente": "2026-12-14T12:05:00+00:00",
    "ayer": {
     "usd": {
      "compra": 59.0,
@@ -69,7 +69,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
+   "leido": "2026-12-15T04:28-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 69.8
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
+   "leido": "2026-12-15T04:28-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -135,7 +135,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
+   "leido": "2026-12-15T04:28-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -164,16 +164,7 @@
    "vigente": false,
    "leido": "2026-12-11T00:17-04:00",
    "fecha_fuente": "2026-12-10",
-   "ayer": {
-    "usd": {
-     "compra": 60.25,
-     "venta": 62.25
-    },
-    "eur": {
-     "compra": 64.8,
-     "venta": 69.0
-    }
-   },
+   "ayer": null,
    "motivo": "no se pudo descargar (500)"
   },
   {
@@ -190,7 +181,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
+   "leido": "2026-12-15T04:28-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -209,15 +200,15 @@
    "tipo": "Asociación",
    "fuente": "https://www.cibao.com.do/api/Coins/GetCoins",
    "usd": {
-    "compra": 60.0,
+    "compra": 59.9,
     "venta": 62.35
    },
    "eur": {
     "compra": 64.5,
-    "venta": 70.0
+    "venta": 69.9
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
+   "leido": "2026-12-15T04:28-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -240,11 +231,11 @@
     "venta": null
    },
    "eur": {
-    "compra": 65.7,
+    "compra": 65.0,
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-12T22:41-04:00",
+   "leido": "2026-12-15T04:28-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -263,40 +254,40 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.9886
+    "pesos": 62.0694
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 67.0961
+    "pesos": 66.8226
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 43.1611
+    "pesos": 43.0867
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 80.4052
+    "pesos": 80.0
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.1153
+    "pesos": 3.1175
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 72.1605
+    "pesos": 71.7927
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.4703
+    "pesos": 0.4719
    }
   ],
-  "fecha_fuente": "Sun, 13 Dec 2026 00:02:32 +0000",
+  "fecha_fuente": "Tue, 15 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
