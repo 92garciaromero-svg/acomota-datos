@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-15T04:28-04:00",
+ "actualizado": "2026-12-16T00:59-04:00",
  "banco_central": {
   "usd": {
-   "compra": 61.9507,
-   "venta": 62.2227
+   "compra": 61.5811,
+   "venta": 62.0488
   },
-  "fecha_fuente": "2026-12-14",
+  "fecha_fuente": "2026-12-15",
   "vigente": true,
-  "leido": "2026-12-15T04:28-04:00",
+  "leido": "2026-12-16T00:59-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.9267,
-   "venta": 62.2909
+   "compra": 61.9507,
+   "venta": 62.2227
   }
  },
  "lugares": [
@@ -30,7 +30,7 @@
     "venta": 69.45
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": "2026-12-14T12:05:00+00:00",
    "ayer": {
     "usd": {
@@ -38,8 +38,8 @@
      "venta": 62.35
     },
     "eur": {
-     "compra": 65.35,
-     "venta": 69.85
+     "compra": 64.95,
+     "venta": 69.45
     }
    }
   },
@@ -69,7 +69,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 69.8
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -127,15 +127,15 @@
    "tipo": "Banco",
    "fuente": "https://www.bdi.com.do/",
    "usd": {
-    "compra": 61.0,
-    "venta": 62.35
+    "compra": 60.5,
+    "venta": 62.25
    },
    "eur": {
-    "compra": 66.0,
-    "venta": 70.0
+    "compra": 65.5,
+    "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -154,18 +154,17 @@
    "tipo": "Banco",
    "fuente": "https://backend.bancovimenca.com/api/services/bank/tasa",
    "usd": {
-    "compra": 60.25,
-    "venta": 62.25
+    "compra": 60.35,
+    "venta": 62.35
    },
    "eur": {
-    "compra": 64.8,
-    "venta": 69.0
+    "compra": 65.0,
+    "venta": 69.5
    },
-   "vigente": false,
-   "leido": "2026-12-11T00:17-04:00",
-   "fecha_fuente": "2026-12-10",
-   "ayer": null,
-   "motivo": "no se pudo descargar (500)"
+   "vigente": true,
+   "leido": "2026-12-16T00:59-04:00",
+   "fecha_fuente": "2026-12-15",
+   "ayer": null
   },
   {
    "id": "apap",
@@ -181,7 +180,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -208,16 +207,16 @@
     "venta": 69.9
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 60.0,
+     "compra": 59.9,
      "venta": 62.35
     },
     "eur": {
      "compra": 64.5,
-     "venta": 70.0
+     "venta": 69.9
     }
    }
   },
@@ -231,11 +230,11 @@
     "venta": null
    },
    "eur": {
-    "compra": 65.0,
+    "compra": 64.8,
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-15T04:28-04:00",
+   "leido": "2026-12-16T00:59-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -243,7 +242,7 @@
      "venta": null
     },
     "eur": {
-     "compra": 65.7,
+     "compra": 65.0,
      "venta": null
     }
    }
@@ -254,32 +253,32 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 62.0694
+    "pesos": 61.9963
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 66.8226
+    "pesos": 66.5513
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 43.0867
+    "pesos": 42.9535
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 80.0
+    "pesos": 79.5418
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.1175
+    "pesos": 3.1318
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 71.7927
+    "pesos": 71.4082
    },
    {
     "codigo": "HTG",
@@ -287,7 +286,7 @@
     "pesos": 0.4719
    }
   ],
-  "fecha_fuente": "Tue, 15 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Wed, 16 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
@@ -359,7 +358,7 @@
   "scotiabank": "ok",
   "caribe": "enlace",
   "bdi": "ok",
-  "vimenca": "error: no se pudo descargar (500)",
+  "vimenca": "ok",
   "apap": "ok",
   "cibao": "ok",
   "caribeexpress": "ok",
