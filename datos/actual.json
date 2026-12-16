@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T00:59-04:00",
+ "actualizado": "2026-12-16T16:13-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.5811,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-15",
   "vigente": true,
-  "leido": "2026-12-16T00:59-04:00",
+  "leido": "2026-12-16T16:13-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.9507,
@@ -26,12 +26,12 @@
     "venta": 62.35
    },
    "eur": {
-    "compra": 64.95,
-    "venta": 69.45
+    "compra": 63.8,
+    "venta": 68.3
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
-   "fecha_fuente": "2026-12-14T12:05:00+00:00",
+   "leido": "2026-12-16T16:13-04:00",
+   "fecha_fuente": "2026-12-16T03:15:00+00:00",
    "ayer": {
     "usd": {
      "compra": 59.0,
@@ -69,7 +69,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
+   "leido": "2026-12-16T16:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 69.8
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
+   "leido": "2026-12-16T16:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -127,15 +127,15 @@
    "tipo": "Banco",
    "fuente": "https://www.bdi.com.do/",
    "usd": {
-    "compra": 60.5,
-    "venta": 62.25
+    "compra": 60.25,
+    "venta": 62.0
    },
    "eur": {
     "compra": 65.5,
     "venta": 69.5
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
+   "leido": "2026-12-16T16:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -158,12 +158,12 @@
     "venta": 62.35
    },
    "eur": {
-    "compra": 65.0,
-    "venta": 69.5
+    "compra": 64.5,
+    "venta": 68.9
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
-   "fecha_fuente": "2026-12-15",
+   "leido": "2026-12-16T16:13-04:00",
+   "fecha_fuente": "2026-12-16",
    "ayer": null
   },
   {
@@ -180,7 +180,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
+   "leido": "2026-12-16T16:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -207,7 +207,7 @@
     "venta": 69.9
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
+   "leido": "2026-12-16T16:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -226,15 +226,15 @@
    "tipo": "Remesadora",
    "fuente": "https://caribeexpress.com.do/servicios/cambio",
    "usd": {
-    "compra": 61.0,
+    "compra": 60.5,
     "venta": null
    },
    "eur": {
-    "compra": 64.8,
+    "compra": 63.8,
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-16T00:59-04:00",
+   "leido": "2026-12-16T16:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
