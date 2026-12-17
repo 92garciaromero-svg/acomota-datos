@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T21:44-04:00",
+ "actualizado": "2026-12-17T13:09-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.2926,
@@ -8,11 +8,11 @@
   },
   "fecha_fuente": "2026-12-16",
   "vigente": true,
-  "leido": "2026-12-16T21:44-04:00",
+  "leido": "2026-12-17T13:09-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 61.9507,
-   "venta": 62.2227
+   "compra": 61.2926,
+   "venta": 61.7412
   }
  },
  "lugares": [
@@ -26,20 +26,20 @@
     "venta": 62.35
    },
    "eur": {
-    "compra": 63.8,
-    "venta": 68.3
+    "compra": 64.1,
+    "venta": 68.6
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
-   "fecha_fuente": "2026-12-16T03:15:00+00:00",
+   "leido": "2026-12-17T13:09-04:00",
+   "fecha_fuente": "2026-12-17T09:50:00+00:00",
    "ayer": {
     "usd": {
      "compra": 59.0,
      "venta": 62.35
     },
     "eur": {
-     "compra": 64.95,
-     "venta": 69.45
+     "compra": 63.8,
+     "venta": 68.3
     }
    }
   },
@@ -69,7 +69,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
+   "leido": "2026-12-17T13:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -77,8 +77,8 @@
      "venta": 62.35
     },
     "eur": {
-     "compra": 64.5,
-     "venta": 70.0
+     "compra": 63.5,
+     "venta": 69.0
     }
    }
   },
@@ -92,11 +92,11 @@
     "venta": 62.35
    },
    "eur": {
-    "compra": 64.8,
-    "venta": 69.8
+    "compra": 63.8,
+    "venta": 68.8
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
+   "leido": "2026-12-17T13:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -127,24 +127,24 @@
    "tipo": "Banco",
    "fuente": "https://www.bdi.com.do/",
    "usd": {
-    "compra": 60.25,
+    "compra": 60.0,
     "venta": 62.0
    },
    "eur": {
-    "compra": 65.5,
-    "venta": 69.5
+    "compra": 65.0,
+    "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
+   "leido": "2026-12-17T13:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 61.0,
-     "venta": 62.35
+     "compra": 60.25,
+     "venta": 62.0
     },
     "eur": {
-     "compra": 66.0,
-     "venta": 70.0
+     "compra": 65.5,
+     "venta": 69.5
     }
    }
   },
@@ -154,17 +154,26 @@
    "tipo": "Banco",
    "fuente": "https://backend.bancovimenca.com/api/services/bank/tasa",
    "usd": {
-    "compra": 60.35,
-    "venta": 62.35
+    "compra": 60.0,
+    "venta": 62.25
    },
    "eur": {
-    "compra": 64.5,
-    "venta": 68.9
+    "compra": 64.0,
+    "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
-   "fecha_fuente": "2026-12-16",
-   "ayer": null
+   "leido": "2026-12-17T13:09-04:00",
+   "fecha_fuente": "2026-12-17",
+   "ayer": {
+    "usd": {
+     "compra": 60.35,
+     "venta": 62.35
+    },
+    "eur": {
+     "compra": 64.5,
+     "venta": 68.9
+    }
+   }
   },
   {
    "id": "apap",
@@ -180,7 +189,7 @@
     "venta": 70.0
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
+   "leido": "2026-12-17T13:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -206,7 +215,7 @@
     "compra": 64.5,
     "venta": 69.9
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-12-16T21:44-04:00",
    "fecha_fuente": null,
    "ayer": {
@@ -218,7 +227,8 @@
      "compra": 64.5,
      "venta": 69.9
     }
-   }
+   },
+   "motivo": "no se pudo descargar (403)"
   },
   {
    "id": "caribeexpress",
@@ -230,19 +240,19 @@
     "venta": null
    },
    "eur": {
-    "compra": 63.8,
+    "compra": 64.5,
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-16T21:44-04:00",
+   "leido": "2026-12-17T13:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 61.0,
+     "compra": 60.5,
      "venta": null
     },
     "eur": {
-     "compra": 65.0,
+     "compra": 63.8,
      "venta": null
     }
    }
@@ -360,7 +370,7 @@
   "bdi": "ok",
   "vimenca": "ok",
   "apap": "ok",
-  "cibao": "ok",
+  "cibao": "error: no se pudo descargar (403)",
   "caribeexpress": "ok",
   "micm": "ok"
  }
