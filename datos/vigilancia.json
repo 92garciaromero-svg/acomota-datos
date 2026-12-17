@@ -40,9 +40,8 @@
   "aviso": null
  },
  "cibao": {
-  "fallas": 1,
-  "aviso": null,
-  "ultimo": "error: no se pudo descargar (403)"
+  "fallas": 0,
+  "aviso": null
  },
  "caribeexpress": {
   "fallas": 0,
