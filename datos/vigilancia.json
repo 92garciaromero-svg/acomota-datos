@@ -36,19 +36,18 @@
   "aviso": null
  },
  "apap": {
-  "fallas": 3,
+  "fallas": 4,
   "aviso": 5,
-  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.8415)"
+  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.7981)"
  },
  "cibao": {
-  "fallas": 3,
+  "fallas": 4,
   "aviso": 6,
-  "ultimo": "error: EUR: la venta (69.9) está a más de 6 % de la referencia (65.8415)"
+  "ultimo": "error: EUR: la venta (69.9) está a más de 6 % de la referencia (65.7981)"
  },
  "caribeexpress": {
-  "fallas": 1,
-  "aviso": null,
-  "ultimo": "error: no se pudo descargar (ConnectTimeout)"
+  "fallas": 0,
+  "aviso": null
  },
  "micm": {
   "fallas": 0,
