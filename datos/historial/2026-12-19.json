@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-19T16:10-04:00",
+ "actualizado": "2026-12-19T19:48-04:00",
  "banco_central": {
   "usd": {
    "compra": 60.6734,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-18",
   "vigente": true,
-  "leido": "2026-12-19T16:10-04:00",
+  "leido": "2026-12-19T19:48-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 60.6734,
@@ -30,7 +30,7 @@
     "venta": 67.55
    },
    "vigente": true,
-   "leido": "2026-12-19T16:10-04:00",
+   "leido": "2026-12-19T19:48-04:00",
    "fecha_fuente": "2026-12-18T11:35:00+00:00",
    "ayer": {
     "usd": {
@@ -69,7 +69,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-19T16:10-04:00",
+   "leido": "2026-12-19T19:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 68.8
    },
    "vigente": true,
-   "leido": "2026-12-19T16:10-04:00",
+   "leido": "2026-12-19T19:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -135,7 +135,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-19T16:10-04:00",
+   "leido": "2026-12-19T19:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -162,7 +162,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-19T16:10-04:00",
+   "leido": "2026-12-19T19:48-04:00",
    "fecha_fuente": "2026-12-21",
    "ayer": {
     "usd": {
@@ -227,7 +227,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-19T16:10-04:00",
+   "leido": "2026-12-19T19:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
