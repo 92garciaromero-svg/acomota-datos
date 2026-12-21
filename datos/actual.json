@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-19T19:48-04:00",
+ "actualizado": "2026-12-21T16:09-04:00",
  "banco_central": {
   "usd": {
    "compra": 60.6734,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-18",
   "vigente": true,
-  "leido": "2026-12-19T19:48-04:00",
+  "leido": "2026-12-21T16:09-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 60.6734,
@@ -26,12 +26,12 @@
     "venta": 62.35
    },
    "eur": {
-    "compra": 63.05,
-    "venta": 67.55
+    "compra": 63.35,
+    "venta": 67.85
    },
    "vigente": true,
-   "leido": "2026-12-19T19:48-04:00",
-   "fecha_fuente": "2026-12-18T11:35:00+00:00",
+   "leido": "2026-12-21T16:09-04:00",
+   "fecha_fuente": "2026-12-21T09:50:00+00:00",
    "ayer": {
     "usd": {
      "compra": 59.0,
@@ -69,7 +69,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-19T19:48-04:00",
+   "leido": "2026-12-21T16:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 68.8
    },
    "vigente": true,
-   "leido": "2026-12-19T19:48-04:00",
+   "leido": "2026-12-21T16:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -135,7 +135,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-19T19:48-04:00",
+   "leido": "2026-12-21T16:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -162,7 +162,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-19T19:48-04:00",
+   "leido": "2026-12-21T16:09-04:00",
    "fecha_fuente": "2026-12-21",
    "ayer": {
     "usd": {
@@ -192,7 +192,7 @@
    "leido": "2026-12-17T18:43-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (70.0) está a más de 6 % de la referencia (65.7981)"
+   "motivo": "EUR: la venta (70.0) está a más de 6 % de la referencia (65.6987)"
   },
   {
    "id": "cibao",
@@ -211,7 +211,7 @@
    "leido": "2026-12-17T18:43-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "no se pudo descargar (403)"
+   "motivo": "EUR: la venta (69.9) está a más de 6 % de la referencia (65.6987)"
   },
   {
    "id": "caribeexpress",
@@ -227,7 +227,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-19T19:48-04:00",
+   "leido": "2026-12-21T16:09-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -246,17 +246,17 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.5839
+    "pesos": 61.4628
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 65.7981
+    "pesos": 65.6987
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 42.5749
+    "pesos": 42.584
    },
    {
     "codigo": "GBP",
@@ -266,20 +266,20 @@
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0882
+    "pesos": 3.0674
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 70.6564
+    "pesos": 70.7514
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.47
+    "pesos": 0.466
    }
   ],
-  "fecha_fuente": "Sat, 19 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Mon, 21 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
@@ -352,8 +352,8 @@
   "caribe": "enlace",
   "bdi": "ok",
   "vimenca": "ok",
-  "apap": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.7981)",
-  "cibao": "error: no se pudo descargar (403)",
+  "apap": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.6987)",
+  "cibao": "error: EUR: la venta (69.9) está a más de 6 % de la referencia (65.6987)",
   "caribeexpress": "ok",
   "micm": "ok"
  }
