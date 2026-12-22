@@ -36,14 +36,12 @@
   "aviso": null
  },
  "apap": {
-  "fallas": 9,
-  "aviso": 5,
-  "ultimo": "error: EUR: la venta (70.0) está a más de 6 % de la referencia (65.7808)"
+  "fallas": 0,
+  "aviso": null
  },
  "cibao": {
-  "fallas": 9,
-  "aviso": 6,
-  "ultimo": "error: EUR: la venta (69.9) está a más de 6 % de la referencia (65.7808)"
+  "fallas": 0,
+  "aviso": null
  },
  "caribeexpress": {
   "fallas": 0,
