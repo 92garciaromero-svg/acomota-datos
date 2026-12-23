@@ -28,16 +28,18 @@
   "aviso": null
  },
  "bdi": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "error: EUR: la venta saltó de 69.0 a 66.0 (más de 3 %)"
  },
  "vimenca": {
   "fallas": 0,
   "aviso": null
  },
  "apap": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (65.5093)"
  },
  "cibao": {
   "fallas": 0,

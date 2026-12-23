@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T19:45-04:00",
+ "actualizado": "2026-12-23T13:48-04:00",
  "banco_central": {
   "usd": {
    "compra": 60.5873,
@@ -8,11 +8,11 @@
   },
   "fecha_fuente": "2026-12-22",
   "vigente": true,
-  "leido": "2026-12-22T19:45-04:00",
+  "leido": "2026-12-23T13:48-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 60.6033,
-   "venta": 61.0023
+   "compra": 60.5873,
+   "venta": 60.9297
   }
  },
  "lugares": [
@@ -30,7 +30,7 @@
     "venta": 67.85
    },
    "vigente": true,
-   "leido": "2026-12-22T19:45-04:00",
+   "leido": "2026-12-23T13:48-04:00",
    "fecha_fuente": "2026-12-21T17:00:00+00:00",
    "ayer": {
     "usd": {
@@ -69,7 +69,7 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-22T19:45-04:00",
+   "leido": "2026-12-23T13:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -96,7 +96,7 @@
     "venta": 68.8
    },
    "vigente": true,
-   "leido": "2026-12-22T19:45-04:00",
+   "leido": "2026-12-23T13:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -134,7 +134,7 @@
     "compra": 65.0,
     "venta": 69.0
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-12-22T19:45-04:00",
    "fecha_fuente": null,
    "ayer": {
@@ -146,7 +146,8 @@
      "compra": 65.0,
      "venta": 69.0
     }
-   }
+   },
+   "motivo": "EUR: la venta saltó de 69.0 a 66.0 (más de 3 %)"
   },
   {
    "id": "vimenca",
@@ -162,8 +163,8 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-22T19:45-04:00",
-   "fecha_fuente": "2026-12-22",
+   "leido": "2026-12-23T13:48-04:00",
+   "fecha_fuente": "2026-12-23",
    "ayer": {
     "usd": {
      "compra": 59.5,
@@ -188,10 +189,20 @@
     "compra": 64.0,
     "venta": 69.5
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-12-22T19:45-04:00",
    "fecha_fuente": null,
-   "ayer": null
+   "ayer": {
+    "usd": {
+     "compra": 59.5,
+     "venta": 62.25
+    },
+    "eur": {
+     "compra": 64.0,
+     "venta": 69.5
+    }
+   },
+   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (65.5093)"
   },
   {
    "id": "cibao",
@@ -207,9 +218,18 @@
     "venta": 69.0
    },
    "vigente": true,
-   "leido": "2026-12-22T19:45-04:00",
+   "leido": "2026-12-23T13:48-04:00",
    "fecha_fuente": null,
-   "ayer": null
+   "ayer": {
+    "usd": {
+     "compra": 59.5,
+     "venta": 62.15
+    },
+    "eur": {
+     "compra": 63.5,
+     "venta": 69.0
+    }
+   }
   },
   {
    "id": "caribeexpress",
@@ -225,7 +245,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-22T19:45-04:00",
+   "leido": "2026-12-23T13:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -244,40 +264,40 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.4893
+    "pesos": 61.2858
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 65.7808
+    "pesos": 65.5093
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 42.6694
+    "pesos": 42.6803
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 78.5978
+    "pesos": 78.3024
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0713
+    "pesos": 3.0628
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 70.932
+    "pesos": 70.8115
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.47
+    "pesos": 0.4644
    }
   ],
-  "fecha_fuente": "Tue, 22 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Wed, 23 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
@@ -348,9 +368,9 @@
   "bhd": "ok",
   "scotiabank": "ok",
   "caribe": "enlace",
-  "bdi": "ok",
+  "bdi": "error: EUR: la venta saltó de 69.0 a 66.0 (más de 3 %)",
   "vimenca": "ok",
-  "apap": "ok",
+  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (65.5093)",
   "cibao": "ok",
   "caribeexpress": "ok",
   "micm": "ok"
