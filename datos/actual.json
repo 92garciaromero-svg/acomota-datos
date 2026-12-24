@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T19:41-04:00",
+ "actualizado": "2026-12-24T13:37-04:00",
  "banco_central": {
   "usd": {
    "compra": 60.778,
    "venta": 61.1326
   },
-  "fecha_fuente": "2026-12-23",
+  "fecha_fuente": "2026-12-24",
   "vigente": true,
-  "leido": "2026-12-23T19:41-04:00",
+  "leido": "2026-12-24T13:37-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
-   "compra": 60.5873,
-   "venta": 60.9297
+   "compra": 60.778,
+   "venta": 61.1326
   }
  },
  "lugares": [
@@ -30,7 +30,7 @@
     "venta": 67.85
    },
    "vigente": true,
-   "leido": "2026-12-23T19:41-04:00",
+   "leido": "2026-12-24T13:37-04:00",
    "fecha_fuente": "2026-12-21T17:00:00+00:00",
    "ayer": {
     "usd": {
@@ -68,7 +68,7 @@
     "compra": 63.5,
     "venta": 69.0
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-12-23T19:41-04:00",
    "fecha_fuente": null,
    "ayer": {
@@ -80,7 +80,8 @@
      "compra": 63.5,
      "venta": 69.0
     }
-   }
+   },
+   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (65.0237)"
   },
   {
    "id": "scotiabank",
@@ -96,7 +97,7 @@
     "venta": 68.8
    },
    "vigente": true,
-   "leido": "2026-12-23T19:41-04:00",
+   "leido": "2026-12-24T13:37-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -128,14 +129,14 @@
    "fuente": "https://www.bdi.com.do/",
    "usd": {
     "compra": 59.75,
-    "venta": 61.85
+    "venta": 62.0
    },
    "eur": {
     "compra": 64.5,
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-23T19:41-04:00",
+   "leido": "2026-12-24T13:37-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -143,8 +144,8 @@
      "venta": 61.85
     },
     "eur": {
-     "compra": 65.0,
-     "venta": 69.0
+     "compra": 64.5,
+     "venta": 68.5
     }
    }
   },
@@ -162,8 +163,8 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-23T19:41-04:00",
-   "fecha_fuente": "2026-12-23",
+   "leido": "2026-12-24T13:37-04:00",
+   "fecha_fuente": "2026-12-24",
    "ayer": {
     "usd": {
      "compra": 59.5,
@@ -191,17 +192,8 @@
    "vigente": false,
    "leido": "2026-12-22T19:45-04:00",
    "fecha_fuente": null,
-   "ayer": {
-    "usd": {
-     "compra": 59.5,
-     "venta": 62.25
-    },
-    "eur": {
-     "compra": 64.0,
-     "venta": 69.5
-    }
-   },
-   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (65.5093)"
+   "ayer": null,
+   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (65.0237)"
   },
   {
    "id": "cibao",
@@ -216,7 +208,7 @@
     "compra": 63.5,
     "venta": 69.0
    },
-   "vigente": true,
+   "vigente": false,
    "leido": "2026-12-23T19:41-04:00",
    "fecha_fuente": null,
    "ayer": {
@@ -228,7 +220,8 @@
      "compra": 63.5,
      "venta": 69.0
     }
-   }
+   },
+   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (65.0237)"
   },
   {
    "id": "caribeexpress",
@@ -236,7 +229,7 @@
    "tipo": "Remesadora",
    "fuente": "https://caribeexpress.com.do/servicios/cambio",
    "usd": {
-    "compra": 60.0,
+    "compra": 60.25,
     "venta": null
    },
    "eur": {
@@ -244,7 +237,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-23T19:41-04:00",
+   "leido": "2026-12-24T13:37-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -263,40 +256,40 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.2858
+    "pesos": 60.8495
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 65.5093
+    "pesos": 65.0237
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 42.6803
+    "pesos": 42.3639
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 78.3024
+    "pesos": 77.7303
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0628
+    "pesos": 3.0414
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 70.8115
+    "pesos": 70.3087
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.4644
+    "pesos": 0.4628
    }
   ],
-  "fecha_fuente": "Wed, 23 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Thu, 24 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
@@ -364,13 +357,13 @@
   "bancocentral": "ok",
   "popular": "ok",
   "banreservas": "enlace",
-  "bhd": "ok",
+  "bhd": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (65.0237)",
   "scotiabank": "ok",
   "caribe": "enlace",
   "bdi": "ok",
   "vimenca": "ok",
-  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (65.5093)",
-  "cibao": "ok",
+  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (65.0237)",
+  "cibao": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (65.0237)",
   "caribeexpress": "ok",
   "micm": "ok"
  }
