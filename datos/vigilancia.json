@@ -8,21 +8,23 @@
   "aviso": null
  },
  "popular": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "vieja: la fuente no actualiza desde el 2026-12-21"
  },
  "banreservas": {
   "fallas": 0,
   "aviso": null
  },
  "bhd": {
-  "fallas": 2,
-  "aviso": null,
-  "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (65.0237)"
+  "fallas": 3,
+  "aviso": 8,
+  "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9013)"
  },
  "scotiabank": {
-  "fallas": 0,
-  "aviso": null
+  "fallas": 1,
+  "aviso": null,
+  "ultimo": "error: EUR: la venta (68.8) está a más de 6 % de la referencia (64.9013)"
  },
  "caribe": {
   "fallas": 0,
@@ -37,14 +39,14 @@
   "aviso": null
  },
  "apap": {
-  "fallas": 4,
+  "fallas": 5,
   "aviso": 7,
-  "ultimo": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (65.0237)"
+  "ultimo": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.9013)"
  },
  "cibao": {
-  "fallas": 2,
-  "aviso": null,
-  "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (65.0237)"
+  "fallas": 3,
+  "aviso": 9,
+  "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9013)"
  },
  "caribeexpress": {
   "fallas": 0,
