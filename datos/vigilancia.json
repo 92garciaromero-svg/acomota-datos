@@ -8,7 +8,7 @@
   "aviso": null
  },
  "popular": {
-  "fallas": 3,
+  "fallas": 4,
   "aviso": 10,
   "ultimo": "vieja: la fuente no actualiza desde el 2026-12-21"
  },
@@ -17,7 +17,7 @@
   "aviso": null
  },
  "bhd": {
-  "fallas": 5,
+  "fallas": 6,
   "aviso": 8,
   "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)"
  },
@@ -38,14 +38,14 @@
   "aviso": null
  },
  "apap": {
-  "fallas": 7,
+  "fallas": 8,
   "aviso": 7,
   "ultimo": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.9308)"
  },
  "cibao": {
-  "fallas": 5,
+  "fallas": 6,
   "aviso": 9,
-  "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)"
+  "ultimo": "error: no se pudo descargar (403)"
  },
  "caribeexpress": {
   "fallas": 0,

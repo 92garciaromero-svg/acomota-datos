@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-26T12:48-04:00",
+ "actualizado": "2026-12-26T16:43-04:00",
  "banco_central": {
   "usd": {
    "compra": 60.778,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-24",
   "vigente": true,
-  "leido": "2026-12-26T12:48-04:00",
+  "leido": "2026-12-26T16:43-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 60.778,
@@ -30,7 +30,7 @@
     "venta": 67.85
    },
    "vigente": false,
-   "leido": "2026-12-26T12:48-04:00",
+   "leido": "2026-12-26T16:43-04:00",
    "fecha_fuente": "2026-12-21T17:00:00+00:00",
    "motivo": "la fuente no actualiza desde el 2026-12-21",
    "ayer": null
@@ -80,7 +80,7 @@
     "venta": 68.8
    },
    "vigente": true,
-   "leido": "2026-12-26T12:48-04:00",
+   "leido": "2026-12-26T16:43-04:00",
    "fecha_fuente": null,
    "ayer": null
   },
@@ -110,7 +110,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-26T12:48-04:00",
+   "leido": "2026-12-26T16:43-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -137,7 +137,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-26T12:48-04:00",
+   "leido": "2026-12-26T16:43-04:00",
    "fecha_fuente": "2026-12-28",
    "ayer": {
     "usd": {
@@ -186,7 +186,7 @@
    "leido": "2026-12-23T19:41-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)"
+   "motivo": "no se pudo descargar (403)"
   },
   {
    "id": "caribeexpress",
@@ -202,7 +202,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-26T12:48-04:00",
+   "leido": "2026-12-26T16:43-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -328,7 +328,7 @@
   "bdi": "ok",
   "vimenca": "ok",
   "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.9308)",
-  "cibao": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)",
+  "cibao": "error: no se pudo descargar (403)",
   "caribeexpress": "ok",
   "micm": "ok"
  }
