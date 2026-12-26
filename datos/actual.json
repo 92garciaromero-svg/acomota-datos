@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T19:23-04:00",
+ "actualizado": "2026-12-26T12:48-04:00",
  "banco_central": {
   "usd": {
    "compra": 60.778,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-24",
   "vigente": true,
-  "leido": "2026-12-25T19:23-04:00",
+  "leido": "2026-12-26T12:48-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 60.778,
@@ -30,19 +30,10 @@
     "venta": 67.85
    },
    "vigente": false,
-   "leido": "2026-12-25T19:23-04:00",
+   "leido": "2026-12-26T12:48-04:00",
    "fecha_fuente": "2026-12-21T17:00:00+00:00",
    "motivo": "la fuente no actualiza desde el 2026-12-21",
-   "ayer": {
-    "usd": {
-     "compra": 58.95,
-     "venta": 62.3
-    },
-    "eur": {
-     "compra": 63.35,
-     "venta": 67.85
-    }
-   }
+   "ayer": null
   },
   {
    "id": "banreservas",
@@ -73,7 +64,7 @@
    "leido": "2026-12-23T19:41-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.9013)"
+   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)"
   },
   {
    "id": "scotiabank",
@@ -88,20 +79,10 @@
     "compra": 63.8,
     "venta": 68.8
    },
-   "vigente": false,
-   "leido": "2026-12-24T19:23-04:00",
+   "vigente": true,
+   "leido": "2026-12-26T12:48-04:00",
    "fecha_fuente": null,
-   "ayer": {
-    "usd": {
-     "compra": 59.0,
-     "venta": 62.35
-    },
-    "eur": {
-     "compra": 63.8,
-     "venta": 68.8
-    }
-   },
-   "motivo": "EUR: la venta (68.8) está a más de 6 % de la referencia (64.9013)"
+   "ayer": null
   },
   {
    "id": "caribe",
@@ -129,7 +110,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-25T19:23-04:00",
+   "leido": "2026-12-26T12:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -156,7 +137,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-25T19:23-04:00",
+   "leido": "2026-12-26T12:48-04:00",
    "fecha_fuente": "2026-12-28",
    "ayer": {
     "usd": {
@@ -186,7 +167,7 @@
    "leido": "2026-12-22T19:45-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (64.9013)"
+   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (64.9308)"
   },
   {
    "id": "cibao",
@@ -205,7 +186,7 @@
    "leido": "2026-12-23T19:41-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.9013)"
+   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)"
   },
   {
    "id": "caribeexpress",
@@ -221,7 +202,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-25T19:23-04:00",
+   "leido": "2026-12-26T12:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -240,32 +221,32 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 60.7165
+    "pesos": 60.746
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 64.9013
+    "pesos": 64.9308
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 42.2672
+    "pesos": 42.2958
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 77.5434
+    "pesos": 77.5855
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0458
+    "pesos": 3.0481
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 70.2149
+    "pesos": 70.2741
    },
    {
     "codigo": "HTG",
@@ -273,7 +254,7 @@
     "pesos": 0.4631
    }
   ],
-  "fecha_fuente": "Fri, 25 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Sat, 26 Dec 2026 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
@@ -341,13 +322,13 @@
   "bancocentral": "ok",
   "popular": "vieja: la fuente no actualiza desde el 2026-12-21",
   "banreservas": "enlace",
-  "bhd": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9013)",
-  "scotiabank": "error: EUR: la venta (68.8) está a más de 6 % de la referencia (64.9013)",
+  "bhd": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)",
+  "scotiabank": "ok",
   "caribe": "enlace",
   "bdi": "ok",
   "vimenca": "ok",
-  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.9013)",
-  "cibao": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9013)",
+  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.9308)",
+  "cibao": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9308)",
   "caribeexpress": "ok",
   "micm": "ok"
  }
