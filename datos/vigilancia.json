@@ -16,14 +16,13 @@
   "aviso": null
  },
  "bhd": {
-  "fallas": 13,
+  "fallas": 14,
   "aviso": 8,
   "ultimo": "error: no se pudo descargar (404)"
  },
  "scotiabank": {
-  "fallas": 1,
-  "aviso": null,
-  "ultimo": "error: EUR: la venta (68.8) está a más de 6 % de la referencia (64.8172)"
+  "fallas": 0,
+  "aviso": null
  },
  "caribe": {
   "fallas": 0,
@@ -38,12 +37,12 @@
   "aviso": null
  },
  "apap": {
-  "fallas": 15,
+  "fallas": 16,
   "aviso": 7,
   "ultimo": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.8172)"
  },
  "cibao": {
-  "fallas": 13,
+  "fallas": 14,
   "aviso": 9,
   "ultimo": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.8172)"
  },
