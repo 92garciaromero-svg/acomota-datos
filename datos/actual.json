@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-31T14:34-04:00",
+ "actualizado": "2026-12-31T20:13-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.4523,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-31",
   "vigente": true,
-  "leido": "2026-12-31T14:34-04:00",
+  "leido": "2026-12-31T20:13-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.4523,
@@ -30,7 +30,7 @@
     "venta": 68.15
    },
    "vigente": true,
-   "leido": "2026-12-31T14:34-04:00",
+   "leido": "2026-12-31T20:13-04:00",
    "fecha_fuente": "2026-12-31T12:10:00+00:00",
    "ayer": {
     "usd": {
@@ -88,7 +88,7 @@
     "venta": 68.1
    },
    "vigente": true,
-   "leido": "2026-12-31T14:34-04:00",
+   "leido": "2026-12-31T20:13-04:00",
    "fecha_fuente": null,
    "ayer": null
   },
@@ -118,7 +118,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-31T14:34-04:00",
+   "leido": "2026-12-31T20:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -145,7 +145,7 @@
     "venta": 68.3
    },
    "vigente": true,
-   "leido": "2026-12-31T14:34-04:00",
+   "leido": "2026-12-31T20:13-04:00",
    "fecha_fuente": "2026-12-31",
    "ayer": {
     "usd": {
@@ -175,7 +175,7 @@
    "leido": "2026-12-22T19:45-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (64.8172)"
+   "motivo": "EUR: la venta (69.5) está a más de 6 % de la referencia (64.9351)"
   },
   {
    "id": "cibao",
@@ -194,7 +194,7 @@
    "leido": "2026-12-23T19:41-04:00",
    "fecha_fuente": null,
    "ayer": null,
-   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.8172)"
+   "motivo": "EUR: la venta (69.0) está a más de 6 % de la referencia (64.9351)"
   },
   {
    "id": "caribeexpress",
@@ -210,7 +210,7 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-31T14:34-04:00",
+   "leido": "2026-12-31T20:13-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -229,47 +229,47 @@
    {
     "codigo": "USD",
     "nombre": "Dólar estadounidense",
-    "pesos": 61.1135
+    "pesos": 61.2858
    },
    {
     "codigo": "EUR",
     "nombre": "Euro",
-    "pesos": 64.8172
+    "pesos": 64.9351
    },
    {
     "codigo": "CAD",
     "nombre": "Dólar canadiense",
-    "pesos": 42.3424
+    "pesos": 42.508
    },
    {
     "codigo": "GBP",
     "nombre": "Libra esterlina",
-    "pesos": 77.6639
+    "pesos": 77.9059
    },
    {
     "codigo": "MXN",
     "nombre": "Peso mexicano",
-    "pesos": 3.0656
+    "pesos": 3.0629
    },
    {
     "codigo": "CHF",
     "nombre": "Franco suizo",
-    "pesos": 70.3581
+    "pesos": 70.492
    },
    {
     "codigo": "HTG",
     "nombre": "Gourde haitiano",
-    "pesos": 0.4669
+    "pesos": 0.4681
    }
   ],
-  "fecha_fuente": "Thu, 31 Dec 2026 00:02:31 +0000",
+  "fecha_fuente": "Fri, 01 Jan 2027 00:02:31 +0000",
   "vigente": true,
   "atribucion": "Tasas de otras monedas por ExchangeRate-API (https://www.exchangerate-api.com)",
   "fuente": "https://www.exchangerate-api.com"
  },
  "combustibles": {
-  "publicado": "2026-12-11T21:41:34+00:00",
-  "semana": "12 al 18 de diciembre",
+  "publicado": "2026-12-31T18:46:59+00:00",
+  "semana": "2 al 8 de enero de 2027",
   "precios": [
    {
     "id": "gasolina_premium",
@@ -309,9 +309,9 @@
    {
     "id": "kerosene",
     "nombre": "Kerosene",
-    "precio": 297.1,
+    "precio": 274.9,
     "unidad": "galón",
-    "cambio": -20.6
+    "cambio": -5.6
    },
    {
     "id": "gas_natural",
@@ -321,7 +321,7 @@
     "cambio": 0.0
    }
   ],
-  "enlace": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-4/",
+  "enlace": "https://micm.gob.do/gobierno-congela-precios-de-principales-combustibles-5/",
   "vigente": true,
   "fuente": "https://micm.gob.do"
  },
@@ -335,8 +335,8 @@
   "caribe": "enlace",
   "bdi": "ok",
   "vimenca": "ok",
-  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.8172)",
-  "cibao": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.8172)",
+  "apap": "error: EUR: la venta (69.5) está a más de 6 % de la referencia (64.9351)",
+  "cibao": "error: EUR: la venta (69.0) está a más de 6 % de la referencia (64.9351)",
   "caribeexpress": "ok",
   "micm": "ok"
  }
