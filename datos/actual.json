@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-31T20:13-04:00",
+ "actualizado": "2027-01-01T14:48-04:00",
  "banco_central": {
   "usd": {
    "compra": 61.4523,
@@ -8,7 +8,7 @@
   },
   "fecha_fuente": "2026-12-31",
   "vigente": true,
-  "leido": "2026-12-31T20:13-04:00",
+  "leido": "2027-01-01T14:48-04:00",
   "fuente": "https://www.bancentral.gov.do/",
   "ayer": {
    "compra": 61.4523,
@@ -30,11 +30,11 @@
     "venta": 68.15
    },
    "vigente": true,
-   "leido": "2026-12-31T20:13-04:00",
+   "leido": "2027-01-01T14:48-04:00",
    "fecha_fuente": "2026-12-31T12:10:00+00:00",
    "ayer": {
     "usd": {
-     "compra": 58.75,
+     "compra": 58.45,
      "venta": 62.1
     },
     "eur": {
@@ -88,9 +88,18 @@
     "venta": 68.1
    },
    "vigente": true,
-   "leido": "2026-12-31T20:13-04:00",
+   "leido": "2027-01-01T14:48-04:00",
    "fecha_fuente": null,
-   "ayer": null
+   "ayer": {
+    "usd": {
+     "compra": 58.75,
+     "venta": 62.1
+    },
+    "eur": {
+     "compra": 63.1,
+     "venta": 68.1
+    }
+   }
   },
   {
    "id": "caribe",
@@ -118,7 +127,7 @@
     "venta": 68.5
    },
    "vigente": true,
-   "leido": "2026-12-31T20:13-04:00",
+   "leido": "2027-01-01T14:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
@@ -145,16 +154,16 @@
     "venta": 68.3
    },
    "vigente": true,
-   "leido": "2026-12-31T20:13-04:00",
-   "fecha_fuente": "2026-12-31",
+   "leido": "2027-01-01T14:48-04:00",
+   "fecha_fuente": "2027-01-05",
    "ayer": {
     "usd": {
      "compra": 60.0,
      "venta": 62.25
     },
     "eur": {
-     "compra": 64.0,
-     "venta": 68.5
+     "compra": 63.5,
+     "venta": 68.3
     }
    }
   },
@@ -210,15 +219,15 @@
     "venta": null
    },
    "vigente": true,
-   "leido": "2026-12-31T20:13-04:00",
+   "leido": "2027-01-01T14:48-04:00",
    "fecha_fuente": null,
    "ayer": {
     "usd": {
-     "compra": 60.5,
+     "compra": 60.25,
      "venta": null
     },
     "eur": {
-     "compra": 64.0,
+     "compra": 63.75,
      "venta": null
     }
    }
